@@ -1,3 +1,5 @@
+import projectThreatIntelImg from '../assets/images/project_threat_intel.png';
+
 export interface ProjectItem {
   id: string;
   title: string;
@@ -144,7 +146,7 @@ export const PROJECTS: ProjectItem[] = [
       'Built on a zero-dependency Python standard-library HTTP backend and SQLite database (/api/investigations), paired with a static HTML/CSS/JS frontend that automatically falls back to localStorage for serverless deployments.',
     techStack: ['Python', 'SQLite', 'HTML', 'CSS', 'JavaScript', 'REST API'],
     githubUrl: 'https://github.com/hitesh2114c-cmd/digital-threat-intelligence-platform',
-    image: '/src/assets/images/project_threat_intel.png',
+    image: projectThreatIntelImg,
     imageAlt: 'Digital Threat Intelligence Platform interface showing heuristic indicator extraction, risk score, and incident response steps',
     highlights: [
       'Explainable heuristic engine extracting URLs, domains, emails, phone numbers, and UPI IDs with matched risk reasons',
