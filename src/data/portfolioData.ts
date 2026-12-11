@@ -135,6 +135,24 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'digital-threat-intelligence-platform',
+    title: 'Digital Threat Intelligence Platform',
+    category: 'Full-Stack',
+    summary:
+      'Cyber threat inspection platform for analyzing suspicious messages, links, emails, QR payloads, files, and payment requests with explainable risk scoring.',
+    architectureDetail:
+      'Built on a zero-dependency Python standard-library HTTP backend and SQLite database (/api/investigations), paired with a static HTML/CSS/JS frontend that automatically falls back to localStorage for serverless deployments.',
+    techStack: ['Python', 'SQLite', 'HTML', 'CSS', 'JavaScript', 'REST API'],
+    githubUrl: 'https://github.com/hitesh2114c-cmd/digital-threat-intelligence-platform',
+    image: '/src/assets/images/project_threat_intel.svg',
+    imageAlt: 'Digital Threat Intelligence Platform interface showing heuristic indicator extraction, risk score, and incident response steps',
+    highlights: [
+      'Explainable heuristic engine extracting URLs, domains, emails, phone numbers, and UPI IDs with matched risk reasons',
+      'Zero-dependency Python http.server + SQLite backend with automatic localStorage fallback on static hosts',
+      'Guided incident response planner generating tailored recovery steps and managing up to 60 saved investigations',
+    ],
+  },
+  {
     id: 'campus-connect',
     title: 'Campus Connect',
     category: 'Full-Stack',
