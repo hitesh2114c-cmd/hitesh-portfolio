@@ -40,7 +40,7 @@ export const PROFILE = {
   email: 'hitesh2114c@gmail.com',
   githubUrl: 'https://github.com/hitesh2114c-cmd',
   linkedinUrl: 'https://www.linkedin.com/in/hitesh-m-2b8464384/',
-  heroImage: '/src/assets/images/hitesh_profile.png',
+  heroImage: '/src/assets/images/hitesh_profile.jpg',
 };
 
 export const EDUCATION = {
