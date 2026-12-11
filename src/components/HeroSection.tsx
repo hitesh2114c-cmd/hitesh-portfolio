@@ -91,10 +91,10 @@ export default function HeroSection() {
               {!imageError ? (
                 <img
                   src={PROFILE.heroImage}
-                  alt="Minimalist developer workstation of Hitesh M showing clean code environment on a bright oak desk"
+                  alt="Portrait of Hitesh M"
                   referrerPolicy="no-referrer"
                   onError={() => setImageError(true)}
-                  className="h-full w-full object-cover lg:h-full"
+                  className="h-full w-full object-cover object-[50%_42%] lg:h-full"
                 />
               ) : (
                 <div className="flex h-full min-h-[280px] flex-col justify-between bg-zinc-900 p-8 text-white">
